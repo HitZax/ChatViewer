@@ -2,8 +2,7 @@
 
 View exported or copied chats as proper chat bubbles, right in your browser. One HTML file, no install, no server, no account.
 
-**GitHub:** [github.com/HitZax/ChatViewer](https://github.com/HitZax/ChatViewer)
-**Live app:** [hitzax.github.io/ChatViewer](https://hitzax.github.io/ChatViewer/) (once GitHub Pages is enabled, see [Publish your own copy](#publish-your-own-copy))
+**Live app:** [hitzax.github.io/ChatViewer](https://hitzax.github.io/ChatViewer/)
 
 ## Privacy
 
