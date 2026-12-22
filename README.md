@@ -2,8 +2,7 @@
 
 View exported or copied chats as proper chat bubbles, right in your browser. One HTML file, no install, no server, no account.
 
-**GitHub:** [github.com/HitZax/ChatViewer](https://github.com/HitZax/ChatViewer)
-**Live app:** [hitzax.github.io/ChatViewer](https://hitzax.github.io/ChatViewer/) (once GitHub Pages is enabled, see [Publish your own copy](#publish-your-own-copy))
+**Live app:** [hitzax.github.io/ChatViewer](https://hitzax.github.io/ChatViewer/)
 
 ## Privacy
 
@@ -50,14 +49,6 @@ Saved chats use your browser's built-in storage (IndexedDB), so:
 - Clearing site data, or using a private/incognito window, removes them.
 - They are stored unencrypted in your browser profile, so avoid saving sensitive chats on a shared computer.
 - If you run the file locally, moving or renaming `index.html` can make saved chats seem to vanish in some browsers. Keep it in one place.
-
-## Publish your own copy
-
-1. Create a GitHub repository and upload `index.html` (and this README).
-2. Go to **Settings → Pages**, choose **Deploy from a branch**, pick `main` and the root folder, then save.
-3. After a minute or two it is live at `https://<your-username>.github.io/<repo-name>/`.
-
-Never commit real chat exports to a public repository. Anything in it is public.
 
 ## FAQ
 
