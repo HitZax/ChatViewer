@@ -2,7 +2,8 @@
 
 View exported or copied chats as proper chat bubbles, right in your browser. One HTML file, no install, no server, no account.
 
-**Live app:** [hitzax.github.io/ChatViewer](https://hitzax.github.io/ChatViewer/)
+**GitHub:** [github.com/HitZax/ChatViewer](https://github.com/HitZax/ChatViewer)
+**Live app:** [hitzax.github.io/ChatViewer](https://hitzax.github.io/ChatViewer/) (once GitHub Pages is enabled, see [Publish your own copy](#publish-your-own-copy))
 
 ## Privacy
 
@@ -10,16 +11,21 @@ Your chats never leave your device. The page is static, so parsing and display h
 
 ## Features
 
+- **One simple start screen**: paste your chat into the big box, tap **Paste from clipboard**, choose a file, or drop a file anywhere on the page.
 - **Chat bubbles**: your messages on the right, everyone else's on the left, with day separators, timestamps and system messages. Group chats show sender names.
-- **Swap sides**: an export never says who you are, so the viewer makes a guess. Use the **⇄ Swap sides** button or the **I am** dropdown to fix it in one click.
-- **Paste or upload**: drag a file onto the page, click **Open chat file**, click **Paste chat**, or just press Ctrl+V / Cmd+V anywhere on the page.
-- **Fast mode**: for long chats (over 5,000 items) only the messages near your scroll position are drawn, so a year of chat stays smooth. It switches on automatically for big chats and can be toggled manually.
-- **Search**: a built-in search box with match count and previous/next buttons (Enter and Shift+Enter also work). In fast mode, Ctrl+F opens this box instead of the browser's find, because messages that aren't drawn can't be found by the browser.
-- **Saved chats**: keep chats in your browser and reopen them later, including which side is you.
-- **Downloads**:
-  - **⬇ .txt** saves your original text (handy if you pasted it), so you can reload it later.
-  - **⬇ .html** saves the bubbles as a standalone web page that opens anywhere, without this tool.
+- **Swap sides**: an export never says who you are, so the viewer makes a guess. Tap **⇄ Swap** to flip it, or pick yourself under **⋯ → I am** in group chats.
+- **Clean top bar**: just back (**‹ Home**), the chat name, **⇄ Swap**, **🔍** search and a **⋯** menu. On a phone, the back swipe also returns to the start screen, so there is no need to refresh.
+- **⋯ menu**: rename the chat, save it, switch fast mode, and download the chat.
+- **Phone friendly**: large tap targets, no zoom-on-tap, and it respects the notch and bottom bar.
+- **Fast mode**: for long chats (over 5,000 items) only the messages near your scroll position are drawn, so a year of chat stays smooth. It switches on automatically for big chats and can be toggled in the ⋯ menu.
+- **Search**: tap 🔍 to search the whole chat, with match count and previous/next buttons (Enter and Shift+Enter also work). In fast mode, Ctrl+F opens this search instead of the browser's find, because messages that aren't drawn can't be found by the browser.
+- **Saved chats**: saved chats show as cards on the start screen. Tap one to open it, ✎ to rename it, 🗑 to delete it. Your "which side is me" choice is remembered.
+- **Downloads**: **original text (.txt)** gives back what you pasted so you can reload it later, and **web page (.html)** saves the bubbles as a standalone page that opens anywhere.
 - **Dark mode**: follows your system setting.
+
+### Pasting on iPhone
+
+Some apps put each copied message into the clipboard separately, and Safari's normal paste can keep only the first one. This app reads every clipboard item when you paste, and the **Paste from clipboard** button reads them all as well. The page shows "✓ N messages detected" so you can check the whole chat came through.
 
 ## Supported formats
 
@@ -32,9 +38,9 @@ Your chats never leave your device. The page is static, so parsing and display h
 ## How to use
 
 1. Open the live app (or `index.html` on your computer).
-2. Drop in a chat file, or paste copied messages.
-3. If the sides are the wrong way round, click **⇄ Swap sides**.
-4. Optional: **Save** it to reopen later, or download it as `.txt` or `.html`.
+2. Paste your chat in the box and tap **Show chat**, or choose or drop a chat file.
+3. If the sides are the wrong way round, tap **⇄ Swap**.
+4. Optional: open **⋯** to rename, save or download it. Tap **‹ Home** to start another chat.
 
 ## Saved chats: things to know
 
@@ -45,12 +51,20 @@ Saved chats use your browser's built-in storage (IndexedDB), so:
 - They are stored unencrypted in your browser profile, so avoid saving sensitive chats on a shared computer.
 - If you run the file locally, moving or renaming `index.html` can make saved chats seem to vanish in some browsers. Keep it in one place.
 
+## Publish your own copy
+
+1. Create a GitHub repository and upload `index.html` (and this README).
+2. Go to **Settings → Pages**, choose **Deploy from a branch**, pick `main` and the root folder, then save.
+3. After a minute or two it is live at `https://<your-username>.github.io/<repo-name>/`.
+
+Never commit real chat exports to a public repository. Anything in it is public.
+
 ## FAQ
 
 **How does it know which person is me?**
-It doesn't, because exports don't say. It guesses the second person to speak, and you correct it with Swap sides or the dropdown.
+It doesn't, because exports don't say. It guesses the second person to speak, and you correct it with Swap or the **I am** dropdown.
 
-**Why does fast mode say to use the search box instead of Ctrl+F?**
+**Why use 🔍 instead of Ctrl+F in fast mode?**
 To stay fast, it removes far-away messages from the page. The browser can only find what is on the page, so the built-in search looks through the whole chat instead.
 
 **Does it work offline?**
